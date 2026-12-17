@@ -22,3 +22,9 @@ data/*
 # System files
 .DS_Store
 Thumbs.db
+
+# Local drafts and archives (not part of the project)
+app.zip
+presentation/Concrete_Crack_Detection_Presentation.pptx
+presentation/Concrete_Crack_Detection_UPES.pptx
+presentation/Concrete_Crack_Detection_UPES_Short.pptx

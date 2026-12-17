@@ -199,8 +199,7 @@ automated-concrete-crack-detection/
 ├── app/
 │   └── app.py
 │
-├── data/
-│   ├── README.md
+├── data/                  (not on GitHub; download separately)
 │   └── raw/
 │       ├── Positive/
 │       └── Negative/
@@ -214,7 +213,6 @@ automated-concrete-crack-detection/
 │       └── confusion_*.png
 │
 ├── docs/
-│   ├── research_papers/
 │   ├── literature_review.md
 │   ├── references.bib
 │   ├── research_gap.md
@@ -223,7 +221,12 @@ automated-concrete-crack-detection/
 │   ├── experiment_log.md
 │   └── results_analysis.md
 │
+├── presentation/
+│   └── Concrete_Crack_Detection_Final.pptx
+│
 ├── reports/
+│   ├── Research_Project_Report.pdf
+│   └── Research_Paper.pdf
 │
 ├── README.md
 ├── requirements.txt
@@ -327,6 +330,9 @@ The project maintains documentation covering the research process.
 - [Experimental Log](docs/experiment_log.md)
 - [Results Analysis](docs/results_analysis.md)
 - [Bibliography](docs/references.bib)
+- [Final Research Report (PDF)](reports/Research_Project_Report.pdf)
+- [Research Paper (PDF)](reports/Research_Paper.pdf)
+- [Final Presentation (PPTX)](presentation/Concrete_Crack_Detection_Final.pptx)
 
 The documentation connects the reviewed literature to the implemented techniques and experimental findings.
 
@@ -363,18 +369,18 @@ Potential extensions include:
 
 ## Project Status
 
-The core implementation and preliminary experimental evaluation have been completed.
+The project is complete. The implementation, experimental evaluation, final report, research paper and presentation are all included in this repository.
 
 The project currently includes:
 
 - Three OpenCV-based image-processing approaches.
-- A labeled concrete crack dataset.
+- Evaluation on the Mendeley Concrete Crack Images dataset (download separately; see Dataset).
 - Quantitative experimental evaluation.
 - An interactive Streamlit demonstration application.
 - Literature review and research documentation.
 - GitHub-based version control.
 
-The final research paper is planned for preparation using LaTeX and Overleaf.
+The final report and research paper are available in the [reports](reports/) folder.
 
 ## Disclaimer
 
